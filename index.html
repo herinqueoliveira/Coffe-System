@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="nav-bar">
+        <ul class="lista">
+            <li><a href="#img" class="Menulink">Home</a></li>
+            <li><a href="#text2" class="Menulink">Produtos</a></li>
+            <li><a href="#titulo__diferencial" class="Menulink">Diferencial</a></li>
+            <li><a href="#equipe" class="Menulink">Equipe</a></li>
+            <li><a href="#contato" class="Menulink">Contato</a></li>
+            <li><a href="pedido.html" class="btn__pedido">Faça seu pedido</a></li>
+        </ul>
+    </nav>
+    <section id="img">
+
+    <div class="bloco__missao fade-in">
+        <h2 class="titulo__bloco">Missão, Visão e Valores</h2>
+        <div class="texto__bloco">
+            <p><strong>Missão:</strong> Oferecer experiências incríveis com café por meio de 
+                <span class="destaque__amarelo">tecnologia</span>, 
+                <span class="destaque__amarelo">agilidade</span> e 
+                <span class="destaque__amarelo">personalização</span>, conectando pessoas ao prazer de uma boa cafeteria em qualquer lugar.
+            </p>
+
+            <p><strong>Visão:</strong> Ser referência nacional em 
+                <span class="destaque__amarelo">cafeterias digitais</span>, unindo conveniência, qualidade e inovação.
+            </p>
+
+            <p><strong>Valores:</strong></p>
+            <ul class="lista__valores">
+                <li>Paixão pelo café: valorizamos cada grão e preparo.</li>
+                <li>Inovação constante: buscamos sempre encantar com tecnologia.</li>
+                <li>Sustentabilidade: compromisso com o meio ambiente e a comunidade.</li>
+                <li>Excelência no atendimento: cada cliente é único.</li>
+                <li>Transparência: ética e clareza em tudo o que fazemos.</li>
+                <li>Agilidade com qualidade: rapidez sem abrir mão da experiência.</li>
+            </ul>
+        </div>
+    </div>
+    </section>
+
+    <section id="text2" class="produtos-titulo"> 
+        <h3>Nossos Produtos:</h3>
+    </section>
+
+    <main class="geral">
+        <section class="gr1">
+            <div>
+                <img src="img-berryblitz.jpeg" height="200px" width="300px" alt="Chá de frutas vermelhas">
+                <p>Chá de frutas vermelhas</p>
+            </div>
+
+            <div>
+                <img src="img-myrtle-ave.jpeg" height="200px" width="300px" alt="Chá de mirtilo">
+                <p>Chá de mirtilo</p>
+            </div>
+
+            <div>
+                <img src="img-spiced-rum.jpeg" height="200px" width="300px" alt="Café com especiarias">
+                <p>Café com especiarias</p>
+            </div>
+        </section>
+
+        <section class="gr2">
+            <div>
+                <img src="img-bedford-bizarre.jpeg" height="200px" width="300px" alt="Café bizarro bedford">
+                <p>Café bizarro bedford</p>
+            </div>
+
+            <div>
+                <img src="img-donut.jpeg" height="200px" width="300px" alt="Donuts sazonais">
+                <p>Donuts sazonais</p>
+            </div>
+        </section>
+    </main>
+
+    <section id="titulo__diferencial">
+        <div class="diferencial fade-in">
+            <h2>Nosso Diferencial</h2>
+            <p class="texto__diferencial">
+                A <strong>Coffee System</strong> é uma solução 
+                <span class="destaque__amarelo">100% integrada</span>, unindo <strong>tecnologia</strong> e <strong>atendimento personalizado</strong>.
+                Nossos sistemas conectam vendas, estoque, fidelização, custos e gestão administrativa.<br><br>
+                Oferecemos <span class="destaque__amarelo">controle total em tempo real</span>, eficiência operacional e dados estratégicos para otimizar o negócio com 
+                <strong>agilidade, sustentabilidade e crescimento inteligente</strong>. Tudo isso para transformar cada xícara em uma experiência única.
+            </p>
+        </div>
+    </section>
+
+    <section id="equipe">
+        <h2>Nossa Equipe de Desenvolvimento</h2>
+        <div class="membros">
+            <div class="membro">
+                <img src="joaodev.png" alt="João">
+                <p><strong>João Klaywe</strong><br>Desenvolvedor<br> Full Stack</p>
+            </div>
+            <div class="membro">
+                <img src="carlosdev.png" alt="Carlos">
+                <p><strong>Carlos Henrique</strong><br>Desenvolvedor<br>Back-End</p>
+            </div>
+            <div class="membro">
+                <img src="kauedev.png" alt="Kaue">
+                <p><strong>Kaue Henrique</strong><br>Desenvolvedor<br>Full Stack</p>
+            </div>
+            <div class="membro">
+                <img src="matheusdev.png" alt="Matheus">
+                <p><strong>Matheus Paulino</strong><br>Desenvolvedor<br>Front-End</p>
+            </div>
+            <div class="membro">
+                <img src="logandev.png" alt="Logan">
+                <p><strong>Logan Firmo</strong><br>Desenvolvedor<br>Front-End</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato">
+        <h2>Fale Conosco</h2>
+        <form class="formulario" action="#" method="post">
+            <div class="campo">
+                <input type="text" id="nome" name="nome" required placeholder="Seu nome">
+            </div>
+
+            <div class="campo">
+                <input type="email" id="email" name="email" required placeholder="Seu e-mail">
+            </div>
+
+            <div class="campo">
+                <textarea id="mensagem" name="mensagem" rows="5" required placeholder="Escreva sua mensagem..."></textarea>
+            </div>
+
+            <button type="submit" id="enviarWhatsapp">Enviar mensagem</button>
+        </form>
+    </section>
+
+    <footer class="rodape">
+        <p>&copy; 2025 Coffee System. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
