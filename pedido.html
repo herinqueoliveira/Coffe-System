@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Montar Meu Café</title>
+  <link rel="stylesheet" href="pedido.css">
+</head>
+<body>
+
+<header>
+  <h1>Escolha seus ingredientes</h1>
+  <p>Personalize seu café</p>
+</header>
+
+<div class="container">
+  <h2>Escolha seus ingredientes</h2>
+
+  <label for="base">Base do Café:</label>
+  <select id="base">
+    <option value="espresso">Expresso</option>
+    <option value="coado">Coado</option>
+    <option value="capuccino">Capuccino</option>
+    <option value="chá">Chá</option>
+  </select>
+
+  <label for="tamanho">Tamanho:</label>
+  <select id="tamanho">
+    <option value="pequeno">Pequeno (200ml)</option>
+    <option value="medio">Médio (300ml)</option>
+    <option value="grande">Grande (400ml)</option>
+  </select>
+
+  <label>Temperatura:</label>
+  <select id="temperatura">
+    <option value="quente">Quente</option>
+    <option value="morno">Morno</option>
+    <option value="gelado">Gelado</option>
+  </select>
+
+  <label>Açúcar:</label>
+  <select id="acucar">
+    <option value="sem">Sem açúcar</option>
+    <option value="pouco">Pouco</option>
+    <option value="medio">Médio</option>
+    <option value="muito">Muito</option>
+  </select>
+
+ <div class="extras">
+  <span class="extras-label">Extras:</span>
+  <label class="extra-option">
+    <input type="checkbox" id="leite" value="leite">
+    Leite
+  </label>
+  <label class="extra-option">
+    <input type="checkbox" id="leite-vegetal" value="leite-vegetal">
+    Leite Vegetal
+  </label>
+  <label class="extra-option">
+    <input type="checkbox" id="chocolate" value="chocolate">
+    Chocolate
+  </label>
+  <label class="extra-option">
+    <input type="checkbox" id="canela" value="canela">
+    Canela
+  </label>
+</div>
+
+<button onclick="resumirPedido()" class="btn-continuar">Continuar</button>
+<a href="index.html" class="botao-voltar">Voltar</a>
+
+<script src="pedido.js"></script>
